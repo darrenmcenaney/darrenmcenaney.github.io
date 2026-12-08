@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Darren McEnaney | Fiction Author</title>
+  <meta name="description" content="Contact Darren McEnaney for reader enquiries, review requests or professional contact.">
+  <link rel="canonical" href="https://darrenmcenaney.com/contact/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Darren McEnaney">
+  <meta property="og:title" content="Contact Darren McEnaney | Fiction Author">
+  <meta property="og:description" content="Contact Darren McEnaney for reader enquiries, review requests or professional contact.">
+  <meta property="og:url" content="https://darrenmcenaney.com/contact/">
+  <meta property="og:image" content="https://darrenmcenaney.com/img/russet-logo-share.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&amp;family=Lora:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-name" href="/">Darren McEnaney</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/books/">Books</a></li>
+          <li><a href="/books/russet/">Russet</a></li>
+          <li><a href="/books/the-christmas-gift/">The Christmas Gift</a></li>
+          <li><a href="/interviews-media/">Interviews &amp; Media</a></li>
+          <li><a href="/store/">Store</a></li>
+          <li><a href="/contact/" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page-hero">
+      <div class="narrow">
+        <h1>Contact</h1>
+      </div>
+    </div>
+
+    <section style="padding-top:1.5rem">
+      <div class="narrow center">
+        <p class="lead">For reader enquiries, review requests, or professional contact, you can email me directly.</p>
+        <div class="buttons" style="justify-content:center">
+          <a class="button" id="email-link" href="#">Email me</a>
+        </div>
+        <p style="margin-top:1.5rem;color:var(--muted)" id="email-text"></p>
+        <p style="margin-top:2.5rem;color:var(--muted)">You can also find me on <a href="https://www.youtube.com/@AnimalStorytellerWrites" target="_blank" rel="noopener">YouTube</a>, <a href="https://www.facebook.com/AnimalStorytellerWrites" target="_blank" rel="noopener">Facebook</a> and <a href="https://www.instagram.com/animalstorytellerwrites/" target="_blank" rel="noopener">Instagram</a>.</p>
+      </div>
+    </section>
+
+    <script>
+      // EDIT HERE: your email address, split in two so spam bots can't easily read it from the page.
+      // Example: for darren@example.com put "darren" on the first line and "example.com" on the second.
+      var EMAIL_NAME = "Darren";
+      var EMAIL_DOMAIN = "darren@darrenmcenaney.com";
+
+      var address = EMAIL_NAME + "@" + EMAIL_DOMAIN;
+      document.getElementById("email-link").href = "mailto:" + address;
+      document.getElementById("email-text").textContent = address;
+    </script>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <ul>
+        <li><a href="/books/">Books</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/contact/">Contact</a></li>
+        <li><a href="https://www.youtube.com/@AnimalStorytellerWrites" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="https://www.facebook.com/AnimalStorytellerWrites" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="https://www.instagram.com/animalstorytellerwrites/" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+      <small>&copy; <span class="year">2026</span> Darren McEnaney</small>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu button
+    var toggle = document.querySelector(".nav-toggle");
+    var nav = document.getElementById("site-nav");
+    toggle.addEventListener("click", function () {
+      var open = nav.classList.toggle("open");
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    // Keep the footer year current
+    document.querySelectorAll(".year").forEach(function (el) { el.textContent = new Date().getFullYear(); });
+  </script>
+</body>
+</html>

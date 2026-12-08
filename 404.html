@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found | Darren McEnaney</title>
+  <meta name="description" content="This page could not be found.">
+  <link rel="canonical" href="https://darrenmcenaney.com/404-temp/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Darren McEnaney">
+  <meta property="og:title" content="Page not found | Darren McEnaney">
+  <meta property="og:description" content="This page could not be found.">
+  <meta property="og:url" content="https://darrenmcenaney.com/404-temp/">
+  <meta property="og:image" content="https://darrenmcenaney.com/img/russet-logo-share.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&amp;family=Lora:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-name" href="/">Darren McEnaney</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/books/">Books</a></li>
+          <li><a href="/books/russet/">Russet</a></li>
+          <li><a href="/books/the-christmas-gift/">The Christmas Gift</a></li>
+          <li><a href="/interviews-media/">Interviews &amp; Media</a></li>
+          <li><a href="/store/">Store</a></li>
+          <li><a href="/contact/">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page-hero">
+      <div class="narrow">
+        <h1>Page not found</h1>
+        <p class="lead">This page has moved or no longer exists.</p>
+        <div class="buttons" style="justify-content:center">
+          <a class="button" href="/">Go to the home page</a>
+          <a class="button ghost" href="/russet/prologue/">Get the free prologue</a>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <ul>
+        <li><a href="/books/">Books</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/contact/">Contact</a></li>
+        <li><a href="https://www.youtube.com/@AnimalStorytellerWrites" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="https://www.facebook.com/AnimalStorytellerWrites" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="https://www.instagram.com/animalstorytellerwrites/" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+      <small>&copy; <span class="year">2026</span> Darren McEnaney</small>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu button
+    var toggle = document.querySelector(".nav-toggle");
+    var nav = document.getElementById("site-nav");
+    toggle.addEventListener("click", function () {
+      var open = nav.classList.toggle("open");
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    // Keep the footer year current
+    document.querySelectorAll(".year").forEach(function (el) { el.textContent = new Date().getFullYear(); });
+  </script>
+</body>
+</html>
