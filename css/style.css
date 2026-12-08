@@ -128,11 +128,11 @@ section.band + .site-footer, main > section.band:last-child { border-bottom: non
 .status-tag { display: inline-block; font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.75rem; }
 
 /* Two-column feature (text + image) */
-.split { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5rem; align-items: center; }
+.split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3.5rem; align-items: center; }
 .split img { border-radius: var(--radius); }
 .split.reverse > :first-child { order: 2; }
 @media (max-width: 50rem) {
-  .split { grid-template-columns: 1fr; gap: 2rem; }
+  .split { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
   .split.reverse > :first-child { order: 0; }
 }
 
@@ -159,6 +159,22 @@ section.band + .site-footer, main > section.band:last-child { border-bottom: non
 /* Video embed */
 .video { position: relative; aspect-ratio: 16 / 9; margin-top: 1.5rem; border-radius: var(--radius); overflow: hidden; background: #000; }
 .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+/* ---------- Seeking I links (home page) ---------- */
+.si-strip { background: #0a0f24; border-bottom: 1px solid rgba(95, 225, 242, 0.2); text-align: center; font-size: 0.95rem; padding: 0.6rem 0; color: var(--muted); }
+.si-strip strong { color: var(--text); font-weight: 500; }
+.si-strip a { color: #5fe1f2; text-decoration: none; white-space: nowrap; }
+.si-strip a:hover { color: var(--text); text-decoration: underline; }
+
+.si-card {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 3rem; align-items: center;
+  background: linear-gradient(135deg, #0a0f24, #101a33);
+  border: 1px solid rgba(95, 225, 242, 0.2); border-radius: var(--radius); padding: 2.5rem;
+}
+.si-card .status-tag { color: #5fe1f2; }
+.si-card p { color: var(--muted); }
+.si-card .button.ghost:hover { border-color: #5fe1f2; color: #5fe1f2; }
+@media (max-width: 50rem) { .si-card { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; padding: 1.5rem; } .si-card img { width: 100%; max-width: 22rem; } }
 
 /* ---------- Footer ---------- */
 .site-footer { border-top: 1px solid var(--line); padding: 3rem 0; }
